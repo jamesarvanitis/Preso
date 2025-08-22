@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My 4‑Page Presentation</title>
+
+    <!--
+      How to use:
+      1) Save this file as index.html in a new GitHub repo.
+      2) Commit & push.
+      3) In your repo settings → Pages → Deploy from branch (main), folder: /root. Wait for it to build.
+      4) Your deck will be live at: https://<your-username>.github.io/<repo-name>/
+
+      Edit the four <section> blocks below to change your content.
+      Tip: Use <h1> for slide titles, <p> for text, and bullet lists with <ul>.<li>.
+    -->
+
+    <!-- Reveal.js core styles (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css" />
+    <!-- Theme: choose from beige, black, blood, league, moon, night, serif, simple, sky, solarized, white -->
+    <link id="theme" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/white.css" />
+
+    <style>
+      /* Minimal polish for a clean, modern look */
+      :root{
+        --brand: #0f172a; /* slate-900 */
+        --accent: #2563eb; /* blue-600 */
+      }
+      .reveal h1, .reveal h2, .reveal h3 { letter-spacing: .3px; }
+      .reveal section { text-align: left; }
+      .reveal .slides { box-shadow: 0 10px 40px rgba(0,0,0,.12); border-radius: 16px; }
+      .tag { display:inline-block; padding:.28rem .6rem; border-radius:999px; font-size:.7rem; background:rgba(37,99,235,.12); color:var(--accent); margin-left:.5rem; vertical-align: middle; }
+      .lead { font-size: 1.25rem; line-height: 1.7; color:#111827; }
+      .muted { color:#6b7280; }
+      .split { display:grid; grid-template-columns: 1.1fr .9fr; gap: 2rem; align-items:center; }
+      .card { padding:1rem 1.25rem; border:1px solid #e5e7eb; border-radius: 14px; }
+      .footer { position: fixed; right: 22px; bottom: 12px; font-size: 12px; color:#6b7280; }
+      .logo { position: fixed; left: 22px; bottom: 12px; font-size: 12px; color:#6b7280; }
+      .reveal .progress { height: 6px; }
+      .kbd {font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; background:#f3f4f6; border:1px solid #e5e7eb; padding:.1rem .35rem; border-radius:6px; font-size:.85em}
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+        <!-- Slide 1 -->
+        <section data-transition="slide">
+          <h1>
+            Project Title <span class="tag">v1.0</span>
+          </h1>
+          <p class="lead">One‑liner explaining the value proposition. Keep it crisp.
+          </p>
+          <ul>
+            <li>Problem we solve</li>
+            <li>Who it’s for</li>
+            <li>What makes it different</li>
+          </ul>
+          <p class="muted">Use ← → or spacebar to navigate. Press <span class="kbd">F</span> for fullscreen.</p>
+        </section>
+
+        <!-- Slide 2 -->
+        <section data-transition="convex">
+          <h2>Opportunity & Context</h2>
+          <div class="split">
+            <div>
+              <p>Provide market/context: size, trend, or insight. Bullet the essentials:</p>
+              <ul>
+                <li>Insight #1 backed by a stat</li>
+                <li>Customer pain point</li>
+                <li>Why now / timing</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3 style="margin-top:0">Key Metric</h3>
+              <p class="lead" style="margin:.2rem 0 0 0"><strong>123%</strong> YoY growth</p>
+              <p class="muted" style="margin-top:.3rem">Swap this with your real metric.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 3 -->
+        <section data-transition="zoom">
+          <h2>Solution & Demo</h2>
+          <p class="lead">Describe how it works. If you have a demo link, drop it below.</p>
+          <ul>
+            <li>Core feature A (benefit)</li>
+            <li>Core feature B (benefit)</li>
+            <li>Core feature C (benefit)</li>
+          </ul>
+          <p>Live demo: <a href="#" target="_blank" rel="noreferrer">your-demo-link.com</a></p>
+        </section>
+
+        <!-- Slide 4 -->
+        <section data-transition="fade">
+          <h2>Next Steps</h2>
+          <ul>
+            <li>Ask: funding, sign‑ups, feedback, partnership, etc.</li>
+            <li>Timeline / milestones</li>
+            <li>Contact: you@domain.com</li>
+          </ul>
+          <p class="muted">Thank you! Press <span class="kbd">S</span> for speaker notes mode.</p>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="logo">Your Logo</div>
+    <div class="footer">© <span id="year"></span> Your Name</div>
+
+    <!-- Reveal.js core script (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+    <script>
+      // Initialize Reveal deck
+      const deck = new Reveal({
+        hash: true,          // updates URL so you can deep‑link to slides
+        slideNumber: true,   // show slide numbers
+        progress: true,      // progress bar at the bottom
+        controls: true,      // next/prev arrows
+        center: true,        // vertically center content
+        transition: 'slide', // default transition (per‑slide overrides above)
+      });
+      deck.initialize();
+
+      // Dynamic year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Optional: Speaker notes shortcut hint (press "S" to open in a new window)
+      // Add notes to any slide by placing a <aside class="notes">Your notes…</aside> inside the <section>.
+    </script>
+  </body>
+</html>
